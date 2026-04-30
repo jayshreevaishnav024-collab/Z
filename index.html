@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>School Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌟 ABC School</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#notice">Notice</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#facilities">Facilities</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>Welcome to Our School</h2>
+    <img src="images/school.jpg" width="80%">
+    <p>Our school provides quality education with modern facilities.</p>
+</section>
+
+<section id="notice">
+    <h2>📢 Notice Board</h2>
+    <ul id="noticeList"></ul>
+    <input type="text" id="noticeInput" placeholder="Enter notice">
+    <button onclick="addNotice()">Add Notice</button>
+</section>
+
+<section id="calendar">
+    <h2>📅 School Calendar</h2>
+    <input type="date" id="date">
+    <input type="text" id="event" placeholder="Event">
+    <button onclick="addEvent()">Add Event</button>
+    <ul id="eventList"></ul>
+</section>
+
+<section id="attendance">
+    <h2>📊 Attendance</h2>
+    <input type="text" id="studentName" placeholder="Student Name">
+    <select id="status">
+        <option>Present</option>
+        <option>Absent</option>
+    </select>
+    <button onclick="markAttendance()">Mark</button>
+    <ul id="attendanceList"></ul>
+</section>
+
+<section id="facilities">
+    <h2>🏫 Our Facilities</h2>
+    <ul>
+        <li>📚 Library</li>
+        <li>💻 Computer Lab</li>
+        <li>🎵 Music Room</li>
+        <li>💃 Dance Studio</li>
+        <li>⚽ Sports Ground</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2026 ABC School</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
